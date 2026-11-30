@@ -1,0 +1,6 @@
+environment:
+  name: test-sruthi
+  identifier: testsruthi
+  orgIdentifier: default
+  projectIdentifier: Kyriba
+  type: PreProduction
